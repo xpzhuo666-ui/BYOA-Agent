@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2285 >>
+stream
+BT
+/F1 12 Tf
+72 735 Td
+14 TL
+(Artificial Intelligence is the study and design of computer systems that can perform) Tj
+T*
+(tasks associated with human intelligence. These tasks include reasoning, learning,) Tj
+T*
+(perception, planning, language understanding, and decision making. In a university) Tj
+T*
+(context, AI is often introduced as a broad field that includes many techniques and) Tj
+T*
+(applications.) Tj
+T*
+T*
+(Machine Learning is a major branch of Artificial Intelligence. Instead of writing) Tj
+T*
+(every instruction manually, developers provide data and allow algorithms to learn) Tj
+T*
+(patterns. Supervised learning uses labeled examples, unsupervised learning finds) Tj
+T*
+(structure in unlabeled data, and reinforcement learning trains systems through rewards) Tj
+T*
+(and feedback.) Tj
+T*
+T*
+(Large Language Models are a modern example of machine learning systems. They are) Tj
+T*
+(trained on large collections of text and can generate fluent language, answer) Tj
+T*
+(questions, summarize documents, translate between languages, and help with programming) Tj
+T*
+(tasks. Their usefulness increases when they are connected to tools that provide) Tj
+T*
+(reliable external context.) Tj
+T*
+T*
+(AI agents combine language models with tools, memory, planning, and decision-making) Tj
+T*
+(loops. A tool-using agent can read a PDF, inspect a CSV file, search online) Tj
+T*
+(information, or call another software service. Function calling is one practical way) Tj
+T*
+(to let a model request a structured tool call while the Python program performs the) Tj
+T*
+(real action.) Tj
+T*
+T*
+(Responsible AI development requires attention to accuracy, fairness, privacy,) Tj
+T*
+(security, and human oversight. AI systems can make mistakes, reflect bias in data, or) Tj
+T*
+(provide outdated information. Developers should test outputs carefully, document) Tj
+T*
+(limitations, and design systems that help users make informed decisions.) Tj
+T*
+T*
+(This sample PDF supports the BYOA assignment by giving the agent enough educational) Tj
+T*
+(content to summarize. A successful agent should extract this text, identify the main) Tj
+T*
+(ideas, and explain the relationship between Artificial Intelligence, Machine Learning,) Tj
+T*
+(Large Language Models, and tool-using AI agents.) Tj
+T*
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2648
+%%EOF

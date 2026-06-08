@@ -1,0 +1,7 @@
+Artificial intelligence is a field of computer science focused on building systems that can perform tasks that usually require human intelligence. These tasks include understanding language, recognizing patterns, solving problems, making predictions, and learning from experience.
+
+Machine learning is one of the most important areas within artificial intelligence. Instead of programming every rule by hand, engineers train models on data so the system can discover patterns. A model that studies many examples of student grades, for example, may learn to predict future performance or identify subjects where students need more help.
+
+Large language models are advanced AI systems trained on very large collections of text. They can answer questions, summarize documents, translate languages, write code, and help people explore ideas. Modern AI agents often combine large language models with tools so they can read files, search the web, calculate results, and take useful actions.
+
+Responsible AI is also important. AI systems should be accurate, fair, transparent, and respectful of privacy. Developers should test systems carefully, explain limitations, and make sure human users remain in control of important decisions.
