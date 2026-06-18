@@ -196,3 +196,17 @@ The `test_data/` folder contains:
 - `sample.pdf`: educational PDF content about AI, Machine Learning, and Large Language Models
 
 These files allow the tools to be tested immediately after installation.
+
+## AI Development Records
+
+This project was developed using AI-assisted coding techniques.
+
+Development prompts and related documentation are stored in the `prompts` directory.
+
+Files:
+
+- prompts/initial_prompt.md
+- prompts/migration_prompt.md
+- prompts/AI_USAGE_REPORT.md
+
+These files document the development process and the prompts used during project generation and migration.
